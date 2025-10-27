@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced Styling and JavaScript</title>
+  <link rel="stylesheet" href="third.css">
+</head>
+
+<body>
+  <header>Advanced Styling and JavaScript Project</header>
+
+  <main>
+    <!-- Responsive Design Info -->
+    <section>
+      <h2>Responsive Design Demo</h2>
+      <p>Resize the browser window to see background color changes for different devices.</p>
+    </section>
+
+    <!-- Interactive Quiz -->
+    <section id="quiz-section">
+      <h2>🧠 Quick Quiz</h2>
+      <p><strong>What does CSS stand for?</strong></p>
+      <button onclick="checkAnswer('a')">Creative Style Sheets</button><br>
+      <button onclick="checkAnswer('b')">Cascading Style Sheets</button><br>
+      <button onclick="checkAnswer('c')">Colorful Style Sheets</button>
+      <p id="quiz-result" style="font-weight:bold; margin-top:10px;"></p>
+    </section>
+
+    <!-- Fetch API Example -->
+    <section>
+      <h2>😂 Random Joke Generator</h2>
+      <p>Click below to fetch a random joke using a public API.</p>
+      <button onclick="getJoke()">Get a Joke</button>
+      <p id="joke" style="margin-top:20px; font-size:18px;"></p>
+    </section>
+  </main>
+  <script src="third.js"></script>
+</body>
+</html>

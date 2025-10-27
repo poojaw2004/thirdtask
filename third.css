@@ -1,0 +1,70 @@
+body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      color: #333;
+    }
+
+    header {
+      background-color: #3949ab;
+      color: white;
+      padding: 15px 0;
+      font-size: 24px;
+      letter-spacing: 1px;
+    }
+
+    main {
+      padding: 30px 20px;
+    }
+
+    section {
+      background: white;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      width: 80%;
+      max-width: 600px;
+    }
+
+    button {
+      background-color: #5e35b1;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #7e57c2;
+    }
+
+    /* ---------- Responsive Design ---------- */
+    @media (max-width: 600px) {
+      body {
+        background: linear-gradient(135deg, #f8bbd0, #f3e5f5);
+      }
+      header {
+        font-size: 20px;
+      }
+      section {
+        width: 90%;
+      }
+    }
+
+    @media (min-width: 601px) and (max-width: 1024px) {
+      body {
+        background: linear-gradient(135deg, #fff9c4, #ffe0b2);
+      }
+    }
+
+    @media (min-width: 1025px) {
+      body {
+        background: linear-gradient(135deg, #c8e6c9, #b3e5fc);
+      }
+    }
